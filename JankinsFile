@@ -1,0 +1,10 @@
+pipeline {
+    agent any
+    stages {
+        stage('Jankins Github') {
+            steps {
+                echo 'Halo Ari Sudah Sukses'
+            }
+        }
+    }
+}
